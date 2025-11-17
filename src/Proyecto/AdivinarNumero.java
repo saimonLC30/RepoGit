@@ -17,6 +17,17 @@ public class AdivinarNumero {
          //(min + max) + min
          num = r.nextInt(11) + 1;
 		
+         do {
+    	 System.out.println("Ingresa un numero entre 1 y 10");
+    	 usuario = leer.nextInt();
+    	 if (num > usuario) {
+    		 System.out.println("El numero que buscas es mayor");
+    	 }else if(num < usuario) {
+    		 System.out.println("El numero que buscas es menor");
+    	 }
+    	 intentos++;
+	}while(num != usuario);
+       
 	}
 
 }
